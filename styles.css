@@ -59,7 +59,10 @@ a { color: inherit; }
 .no-anim .hero-eyebrow,
 .no-anim .hero-rating,
 .no-anim .hero-cta .btn,
-.no-anim .scroll-hint {
+.no-anim .scroll-hint,
+.no-anim .rating-huge,
+.no-anim .hero-ghost,
+.no-anim .meander-track {
   opacity: 1 !important;
   transform: none !important;
   stroke-dashoffset: 0 !important;

@@ -67,8 +67,11 @@
 
       // Extra vangnet: als de intro na 4 s wandkloktijd nog niet klaar is
       // (gethrottlede tab, bevroren rAF), spring dan naar de eindstand.
+      // Staat de hele GSAP-ticker stil, toon dan direct alle content.
+      var frame0 = gsap.ticker.frame;
       setTimeout(function () {
         if (intro.progress() < 1) intro.progress(1);
+        if (gsap.ticker.frame - frame0 < 10) revealAll();
       }, 4000);
       intro
         .from(".hero-eyebrow", { y: 18, opacity: 0, duration: 0.7 })
