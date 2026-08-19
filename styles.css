@@ -14,8 +14,8 @@
   --gold: #c9a45c;
   --gold-soft: #dcbe82;
   --line: rgba(236, 231, 219, 0.14);
-  --font-display: "Marcellus", "Times New Roman", serif;
-  --font-body: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Cinzel", "Times New Roman", serif;
+  --font-body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -55,7 +55,11 @@ a { color: inherit; }
 .no-anim [data-reveal],
 .no-anim .char,
 .no-anim .snake path,
-.no-anim .hero-sub span {
+.no-anim .hero-sub span,
+.no-anim .hero-eyebrow,
+.no-anim .hero-rating,
+.no-anim .hero-cta .btn,
+.no-anim .scroll-hint {
   opacity: 1 !important;
   transform: none !important;
   stroke-dashoffset: 0 !important;
@@ -205,9 +209,9 @@ a { color: inherit; }
 .hero-eyebrow { justify-content: center; margin-bottom: 2.2rem; }
 
 .hero-title {
-  font-size: clamp(3.4rem, 13vw, 10.5rem);
+  font-size: clamp(3rem, 11.5vw, 9.5rem);
   line-height: 0.95;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   color: var(--marble);
 }
 .hero-title .char { display: inline-block; }
@@ -303,7 +307,7 @@ section { padding: clamp(5rem, 11vw, 9rem) clamp(1.5rem, 6vw, 4rem); }
   line-height: 1.12;
   max-width: 18em;
 }
-.intro-title em { color: var(--verdigris-soft); font-style: italic; }
+.intro-title em { color: var(--verdigris-soft); font-style: normal; }
 
 .intro-copy {
   margin-top: 2.6rem;
